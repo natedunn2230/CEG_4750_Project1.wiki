@@ -15,3 +15,4 @@ Welcome to the CEG_4750_Project1 wiki!
 
 ### CTR DIAGRAM
 https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#/media/File:CTR_encryption_2.svg
+https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#/media/File:CTR_decryption_2.svg
