@@ -8,3 +8,6 @@ Welcome to the CEG_4750_Project1 wiki!
 
 ### Potential Starting Point
 * https://www.cryptopp.com/wiki/CTR_Mode
+
+### Description of CTR Can Be Found Here
+* http://www.crypto-it.net/eng/theory/modes-of-block-ciphers.html
