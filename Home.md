@@ -11,3 +11,7 @@ Welcome to the CEG_4750_Project1 wiki!
 
 ### Description of CTR Can Be Found Here
 * http://www.crypto-it.net/eng/theory/modes-of-block-ciphers.html
+
+
+### CTR DIAGRAM
+https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#/media/File:CTR_encryption_2.svg
